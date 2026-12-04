@@ -15,6 +15,8 @@ Built around the custom DSP engine originally developed for [Light Audio Driver 
 
 No external runtime frameworks. No unnecessary complexity. Just pitch shifting.
 
+![LAD Pitch Interface](docs/screenshot.png)
+
 ## Features
 
 ### Custom real-time DSP engine
