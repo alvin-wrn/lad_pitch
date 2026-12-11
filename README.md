@@ -1,5 +1,13 @@
 # LAD Pitch
 
+> **An improved version is out: [Fast Pitch](https://github.com/alvin-wrn/fast_pitch)** (repository `fast_pitch`), in VST3 and VST2.
+>
+> - **Better stereo.** LAD Pitch runs a separate engine on each channel, so on anything that differs between left and right (a panned instrument, a stereo pair, a reverb) the two channels drift apart and the image smears. Fast Pitch analyses both channels together. In a test with a tone placed to the left, shifted up 5 semitones, the two channels stayed 0.996 alike with Fast Pitch, against 0.661 with LAD Pitch (1 = identical), and the source stayed where it was.
+> - **You choose the delay**, from 0.67 ms to 21.33 ms, to the hundredth of a millisecond: shorter for playing live, longer for the cleanest sound. The host is told the latency and keeps everything in time.
+> - **Formants** can be kept while the pitch moves, and shifted on their own.
+>
+> LAD Pitch stays available here for anyone who needs zero reported latency.
+
 **Natural pitch shifting. Real-time performance. Minimal footprint.**
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-555555?style=flat-square)
